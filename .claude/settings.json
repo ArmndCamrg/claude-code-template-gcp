@@ -22,11 +22,16 @@
       "Bash(git push:*)"
     ],
     "deny": [
-      "Bash(terraform apply:*)",
-      "Bash(terraform destroy:*)",
-      "Bash(gcloud projects delete:*)",
-      "Bash(gcloud run deploy * --project=*prod*)",
-      "Bash(git push origin main:*)"
+        "Bash(terraform apply:*)",
+        "Bash(terraform destroy:*)",
+        "Bash(gcloud projects delete:*)",
+        "Bash(gcloud iam:*)",
+        "Bash(gsutil rm -r:*)",
+        "Bash(gcloud run deploy * --project=*prod*)",
+        "Bash(gcloud run deploy * --project=*production*)",
+        "Bash(gcloud run deploy * --project=*prd*)",
+        "Bash(git push origin main:*)",
+        "Bash(git push --force:*)"
     ]
   },
   "hooks": {

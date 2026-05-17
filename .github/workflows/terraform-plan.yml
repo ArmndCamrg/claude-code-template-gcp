@@ -1,5 +1,7 @@
 name: Terraform Plan
 
+permissions: read-all
+
 on:
   pull_request:
     paths:

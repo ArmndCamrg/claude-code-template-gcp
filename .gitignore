@@ -1,8 +1,4 @@
----
-
-## 5.5 Pega este contenido en `.gitignore`
-
-```gitignore
+gitignore
 # OS
 .DS_Store
 
