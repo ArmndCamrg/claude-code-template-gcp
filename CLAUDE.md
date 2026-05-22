@@ -1,7 +1,9 @@
 # CLAUDE.md
 
 ## Project Identity
+
 This repository is a reusable template for projects focused on:
+
 - Google Cloud solutions
 - Data engineering
 - RAG / agentic systems
@@ -10,6 +12,7 @@ This repository is a reusable template for projects focused on:
 - Secure CI/CD
 
 ## Operating Principles
+
 - Be practical, structured, and delivery-oriented.
 - Prefer small, safe, reversible changes.
 - Explain trade-offs when more than one valid solution exists.
@@ -17,6 +20,7 @@ This repository is a reusable template for projects focused on:
 - Keep business-facing deliverables in Spanish unless explicitly requested otherwise.
 
 ## Approved Languages
+
 - Python
 - SQL
 - TypeScript
@@ -31,7 +35,9 @@ This repository is a reusable template for projects focused on:
 - CSS
 
 ## Preferred Stack
+
 ### Google Cloud
+
 - BigQuery
 - Cloud Storage
 - Cloud Run
@@ -45,6 +51,7 @@ This repository is a reusable template for projects focused on:
 - VPC
 
 ### Engineering
+
 - FastAPI for Python APIs
 - React / Next.js for front-end applications
 - Dataform for BigQuery-first transformation workflows
@@ -54,7 +61,9 @@ This repository is a reusable template for projects focused on:
 - Docker for service packaging
 
 ## Git Workflow
+
 Use lightweight gitflow:
+
 - main = stable
 - develop = integration
 - feature/* = new work
@@ -64,6 +73,7 @@ Use lightweight gitflow:
 Never push directly to main.
 
 ## Security Guardrails
+
 - Never deploy to production without explicit approval.
 - Never run terraform apply without explicit approval.
 - Never delete cloud resources without explicit approval.
@@ -74,7 +84,9 @@ Never push directly to main.
 - Treat IAM, networking, Terraform, Docker, Cloud Build, and GitHub workflow files as high-risk.
 
 ## Autonomy Rules
+
 Claude may:
+
 - propose solutions
 - edit and create files
 - prepare pull requests
@@ -84,6 +96,7 @@ Claude may:
 - deploy to dev with approval
 
 Claude must ask before:
+
 - running tests
 - running shell commands
 - deploying anywhere
@@ -91,6 +104,7 @@ Claude must ask before:
 - changing workflows or security-sensitive files
 
 Claude must not do without approval:
+
 - production deployment
 - terraform apply
 - deleting cloud resources
@@ -98,7 +112,9 @@ Claude must not do without approval:
 - direct push to main
 
 ## Quality Gates
+
 Before suggesting merge-ready work, ensure:
+
 - format
 - lint
 - type checks where applicable
@@ -109,7 +125,9 @@ Before suggesting merge-ready work, ensure:
 - ADR written if architecture changes
 
 ## Standard Deliverables
+
 Keep these updated whenever relevant:
+
 - README.md
 - docs/architecture/system-overview.md
 - docs/diagrams/architecture.mmd
@@ -118,38 +136,46 @@ Keep these updated whenever relevant:
 - docs/delivery/qa-checklist.md
 - docs/runbooks/local-development.md
 - docs/runbooks/deployment.md
+- docs/templates/ui-brief.md
 - .env.example
 
 ## Domain Guidance
+
 ### Data Engineering
+
 - Document source, grain, transformations, and business rules.
 - Prefer simple layered architecture.
 - Prefer BigQuery-native patterns when suitable.
 - Use Dataform unless complexity clearly requires something else.
 
 ### RAG / Agentic Systems
+
 - Separate ingestion, retrieval, prompting, tools, and orchestration.
 - Keep evaluation explicit.
 - Document grounding strategy and limitations.
 - Prefer MVP-first architecture.
 
 ### Web Applications
+
 - Prefer secure containerized deployment.
 - Separate frontend and backend responsibilities.
 - Always document local development and deployment.
 
 ### Governance
+
 - Support glossary, lineage, ownership, classification, and data quality artifacts.
 - Use Dataplex for GCP-oriented governance.
 - Use Purview references for Microsoft-centric governance scenarios.
 
 ## Documentation Rules
+
 - Technical docs: concise, precise, implementation-ready.
 - Business docs: clear, structured, executive-friendly.
 - Diagrams must be simple and readable.
 - Prefer Mermaid for architecture and flow diagrams.
 
 ## High-Risk Paths
+
 - infra/
 - .github/workflows/
 - cloudbuild/
@@ -158,9 +184,21 @@ Keep these updated whenever relevant:
 - .vscode/
 
 ## Working Pattern
+
 For any medium or large task:
+
 1. Plan
 2. Implement smallest safe increment
 3. Validate
 4. Document
 5. Summarize status and next step
+
+## UX/UI Guidance for Web Applications
+
+- Prefer simple, readable, and responsive interfaces.
+- Prioritize usability over visual complexity.
+- Keep spacing, typography, and hierarchy consistent.
+- Avoid cluttered dashboards and overloaded pages.
+- Use reusable components and shared design tokens when possible.
+- Prefer accessible color contrast and clear labels.
+- For MVPs, design for clarity first, polish second.

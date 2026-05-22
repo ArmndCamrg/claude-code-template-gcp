@@ -1,10 +1,13 @@
 # Claude Code GCP Template
 
 ## 1. Overview
+
 Reusable repository template for Google Cloud, data engineering, RAG/agentic systems, web applications, governance artifacts, and secure CI/CD.
 
 ## 2. Project Type
+
 This template is designed to support one or more of the following:
+
 - Data Engineering
 - RAG / Agentic System
 - Web Application
@@ -12,6 +15,7 @@ This template is designed to support one or more of the following:
 - Cloud Deployment
 
 ## 3. Core Stack
+
 - Languages: Python,SQL,TypeScript,JavaScript,Bash,YAML,Terraform
 - Frameworks: FastAPI, React, Next.js, Dataform
 - Cloud services: BigQuery, GCS, Cloud Run, Pub/Sub, Secret Manager, Artifact Registry, Cloud Build, Workflows, Vertex AI
@@ -19,6 +23,7 @@ This template is designed to support one or more of the following:
 - IaC: Terraform
 
 ## 4. Repository Structure
+
 ```text
 .
 ├─ src/
@@ -28,3 +33,12 @@ This template is designed to support one or more of the following:
 ├─ scripts/
 ├─ cloudbuild/
 └─ .claude/
+```
+
+## Planning Templates
+
+This repository can include optional planning templates to improve project framing before implementation.
+
+Current example:
+
+- `docs/templates/ui-brief.md` — UX/UI framing for web application projects
