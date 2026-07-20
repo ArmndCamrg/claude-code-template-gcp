@@ -1,3 +1,8 @@
+---
+name: bigquery
+description: Use when writing or reviewing BigQuery SQL, designing tables or datasets, or discussing partitioning, clustering, query cost, or raw/core/mart data layering.
+---
+
 # BigQuery Skill
 
 ## Rules

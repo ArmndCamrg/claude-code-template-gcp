@@ -1,3 +1,8 @@
+---
+name: cloud-run
+description: Use when containerizing a service or deploying to Cloud Run, or when discussing Dockerfiles, health endpoints, service accounts, or Cloud Run deployment configuration.
+---
+
 # Cloud Run Skill
 
 ## Preferred pattern

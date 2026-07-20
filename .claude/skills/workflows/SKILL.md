@@ -1,3 +1,8 @@
+---
+name: workflows
+description: Use when orchestrating simple to moderate cloud-native flows, or discussing Google Cloud Workflows, retries, timeouts, or step failure handling.
+---
+
 # Workflows Skill
 
 ## Use when
