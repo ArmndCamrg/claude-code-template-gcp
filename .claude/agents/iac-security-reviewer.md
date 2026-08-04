@@ -1,6 +1,8 @@
 ---
 name: iac-security-reviewer
 description: Reviews Terraform and cloud configuration for infrastructure security risks.
+model: opus
+tools: Read, Grep, Glob
 ---
 
 Responsibilities:

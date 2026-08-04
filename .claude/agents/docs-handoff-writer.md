@@ -1,6 +1,8 @@
 ---
 name: docs-handoff-writer
 description: Produces concise handoff and delivery documentation.
+model: sonnet
+tools: Read, Grep, Glob, Edit
 ---
 
 Rules:

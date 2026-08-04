@@ -1,3 +1,10 @@
+---
+description: Structured solution ideation and stack stress-test before implementing
+model: opus
+disable-model-invocation: true
+allowed-tools: Read, Grep, Glob, WebSearch
+---
+
 # /autodream
 
 Use this command for structured solution ideation before implementation.

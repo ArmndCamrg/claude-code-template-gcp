@@ -1,3 +1,9 @@
+---
+description: Prepare and run a dev-environment deployment (never production)
+model: sonnet
+disable-model-invocation: true
+---
+
 # /ship-dev
 
 Use this command to prepare a dev deployment safely.

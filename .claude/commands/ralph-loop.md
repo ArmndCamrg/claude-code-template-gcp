@@ -1,3 +1,8 @@
+---
+description: Iterative build loop for implementing a planned increment
+model: sonnet
+---
+
 # /ralph-loop
 
 Use this command for iterative implementation.

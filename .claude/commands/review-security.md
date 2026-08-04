@@ -1,3 +1,9 @@
+---
+description: Focused security review of only the changed files
+model: opus
+disable-model-invocation: true
+---
+
 # /review-security
 
 Use this command to perform a focused security review.
