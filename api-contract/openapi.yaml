@@ -1,0 +1,126 @@
+# OpenAPI contract — single source of truth for this API.
+#
+# Rules (see the api-design skill for full rationale):
+#   - Edit THIS file before implementing an endpoint. Implementation conforms to the contract.
+#   - Never break a published shape without bumping `info.version` and the /v1 path prefix.
+#   - The frontend's typed client is generated from this file — a shape change here is a
+#     breaking change for that generation step.
+#
+# Add real resources under `paths`, using /v1/<plural-noun> — see the /v1/health example below.
+# Add real request/response schemas under `components.schemas` — see the Error schema below.
+
+openapi: 3.1.0
+
+info:
+  title: TODO API name
+  version: "1.0.0"
+  description: TODO one-paragraph description of what this API serves.
+
+servers:
+  # TODO: replace with actual dev/staging/prod URLs before this contract is consumed.
+  - url: https://api.example.com
+    description: TODO environment label
+
+security:
+  - ApiKeyAuth: []
+  # TODO: pick the real scheme(s) for this API and remove the placeholder above if unused.
+
+tags:
+  - name: health
+    description: Service health checks.
+
+paths:
+  /v1/health:
+    get:
+      operationId: getHealth
+      tags: [health]
+      summary: Health check
+      security: [] # public — no auth required
+      responses:
+        "200":
+          description: Service is healthy.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [status]
+                properties:
+                  status:
+                    type: string
+                    example: ok
+        "500":
+          $ref: "#/components/responses/Error"
+
+  # TODO: add real resources here, e.g.:
+  # /v1/customers:
+  #   get:
+  #     operationId: listCustomers
+  #     parameters:
+  #       - $ref: "#/components/parameters/Limit"
+  #       - $ref: "#/components/parameters/Cursor"
+  #     responses:
+  #       "200":
+  #         description: Paginated list of customers.
+  #       "401":
+  #         $ref: "#/components/responses/Error"
+
+components:
+  securitySchemes:
+    ApiKeyAuth:
+      type: apiKey
+      in: header
+      name: X-API-Key
+      # TODO: replace with OAuth2/IAM scheme if this API uses that instead.
+
+  parameters:
+    Limit:
+      name: limit
+      in: query
+      description: Maximum number of items to return.
+      required: false
+      schema:
+        type: integer
+        minimum: 1
+        maximum: 100
+        default: 20
+    Cursor:
+      name: cursor
+      in: query
+      description: Opaque pagination cursor from a previous response's `next_cursor`.
+      required: false
+      schema:
+        type: string
+
+  schemas:
+    Error:
+      type: object
+      required: [code, message]
+      properties:
+        code:
+          type: string
+          description: Machine-readable error code, e.g. "not_found", "validation_error".
+        message:
+          type: string
+          description: Human-readable summary.
+        details:
+          type: object
+          nullable: true
+          description: Optional structured context (field errors, etc.).
+
+    PaginatedMeta:
+      type: object
+      properties:
+        next_cursor:
+          type: string
+          nullable: true
+        total:
+          type: integer
+          nullable: true
+
+  responses:
+    Error:
+      description: Standard error envelope.
+      content:
+        application/json:
+          schema:
+            $ref: "#/components/schemas/Error"
