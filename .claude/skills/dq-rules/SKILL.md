@@ -1,3 +1,8 @@
+---
+name: dq-rules
+description: Use when defining data quality rules, checks, thresholds, or validations on datasets, including rule severity, type, and remediation ownership.
+---
+
 # Data Quality Rules Skill
 
 ## Standard fields

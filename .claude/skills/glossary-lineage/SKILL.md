@@ -1,3 +1,8 @@
+---
+name: glossary-lineage
+description: Use when documenting business glossary terms or data lineage — term definitions, ownership, source of truth, and related metrics or processes.
+---
+
 # Glossary and Lineage Skill
 
 ## Rules

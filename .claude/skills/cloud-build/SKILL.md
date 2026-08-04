@@ -1,3 +1,8 @@
+---
+name: cloud-build
+description: Use when defining or reviewing CI/CD pipelines in Google Cloud Build specifically — cloudbuild.yaml, build steps, triggers, and target project/region/service configuration.
+---
+
 # Cloud Build Skill
 
 ## Rules

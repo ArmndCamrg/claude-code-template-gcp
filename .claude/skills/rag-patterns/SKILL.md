@@ -1,3 +1,8 @@
+---
+name: rag-patterns
+description: Use when designing retrieval-augmented generation systems — chunking, embeddings, retrieval, grounding, or evaluating RAG output quality.
+---
+
 # RAG Patterns Skill
 
 ## Components

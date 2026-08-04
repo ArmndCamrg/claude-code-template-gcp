@@ -1,3 +1,8 @@
+---
+name: nextjs
+description: Use when working on Next.js-specific concerns — routing, SSR/SSG, server components, or data-fetching within a Next.js app.
+---
+
 # Next.js Skill
 
 ## Rules

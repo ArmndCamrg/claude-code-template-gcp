@@ -1,3 +1,8 @@
+---
+name: repo-standards
+description: Use when defining or reviewing repository conventions — folder structure, naming, commit message format, and branch strategy — the repo's rules, not the docs themselves.
+---
+
 # Repo Standards
 
 ## Purpose

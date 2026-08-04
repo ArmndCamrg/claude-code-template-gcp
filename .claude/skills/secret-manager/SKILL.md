@@ -10,3 +10,5 @@ description: Use when handling secrets, API keys, or credentials in code or conf
 - prefer runtime injection
 - document required secret names, not values
 - keep .env.example safe and fake
+- never commit real secrets
+- never suggest plaintext credentials in repo files

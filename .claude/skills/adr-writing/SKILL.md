@@ -1,3 +1,8 @@
+---
+name: adr-writing
+description: Use when writing an Architecture Decision Record — capturing a decision, its context, alternatives considered, and consequences after a material architecture, platform, or delivery-model change.
+---
+
 # ADR Writing Skill
 
 ## Format

@@ -1,3 +1,8 @@
+---
+name: ux-ui
+description: Use when making UX/UI or visual design decisions — layout, usability, information hierarchy, or styling for web interfaces.
+---
+
 # UX/UI Skill
 
 ## Purpose

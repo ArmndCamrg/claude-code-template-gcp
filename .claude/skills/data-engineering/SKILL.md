@@ -1,3 +1,8 @@
+---
+name: data-engineering
+description: Use when building or reviewing data pipelines — ingestion, batch/stream processing, orchestration of data movement, source/grain/lineage documentation — independent of the SQL or transformation tool used.
+---
+
 # Data Engineering Skill
 
 ## Rules

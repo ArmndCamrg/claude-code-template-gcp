@@ -1,3 +1,8 @@
+---
+name: iam-guardrails
+description: Use when assigning or reviewing IAM roles and permissions, enforcing least privilege, avoiding owner/editor grants, or scoping service account access.
+---
+
 # IAM Guardrails Skill
 
 ## Rules

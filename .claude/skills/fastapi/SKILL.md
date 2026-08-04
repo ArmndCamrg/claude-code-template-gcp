@@ -1,3 +1,8 @@
+---
+name: fastapi
+description: Use when building HTTP APIs with FastAPI — endpoints, Pydantic models, dependency injection, async handlers, and request/response validation.
+---
+
 # FastAPI Skill
 
 ## Rules

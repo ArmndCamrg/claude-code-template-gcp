@@ -1,6 +1,6 @@
-# /compact
+# /handoff
 
-Use this command to summarize the session into an execution-ready handoff.
+Use this command to produce an execution-ready delivery handoff for the current session's work.
 
 ## Include
 - Current objective

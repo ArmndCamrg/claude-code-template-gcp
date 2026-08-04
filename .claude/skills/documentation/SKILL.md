@@ -1,3 +1,8 @@
+---
+name: documentation
+description: Use when writing project or product documentation such as READMEs, architecture overviews, or handoff docs — the delivery-ready prose, not architecture decisions or repo conventions.
+---
+
 # Documentation Skill
 
 ## Goal
