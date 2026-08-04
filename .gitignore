@@ -47,4 +47,7 @@ coverage/
 
 # Misc
 .tmp/
-.cache/kamdata-claude-code-template/
+.cache/
+
+# Nested repo (accidental) — never track
+kamdata-claude-code-template/
