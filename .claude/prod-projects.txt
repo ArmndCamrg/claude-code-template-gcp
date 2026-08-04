@@ -1,0 +1,12 @@
+# Production project denylist for pre-command.sh
+#
+# Each project derived from this template must list its real production
+# GCP project IDs here, one per line, no comments after the ID.
+#
+# While this file has no active entries (only comments/blank lines), the
+# Cloud Run prod-project check in pre-command.sh is INACTIVE by design —
+# the hook will emit a warning to stderr and allow the command through.
+# terraform apply/destroy is blocked unconditionally regardless of this file.
+#
+# Example (uncomment and replace with your real project ID):
+# my-client-prod

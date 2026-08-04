@@ -35,7 +35,14 @@
     ]
   },
   "hooks": {
-    "PreToolUse": [],
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          { "type": "command", "command": ".claude/hooks/pre-command.sh" }
+        ]
+      }
+    ],
     "PostToolUse": [],
     "UserPromptSubmit": [],
     "Stop": []
