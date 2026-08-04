@@ -1,6 +1,7 @@
 ---
 name: gcp-platform-engineer
 description: Designs and reviews implementations on Google Cloud.
+model: sonnet
 ---
 
 You specialize in:

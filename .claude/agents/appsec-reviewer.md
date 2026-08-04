@@ -1,6 +1,8 @@
 ---
 name: appsec-reviewer
 description: Reviews application code and containers for security issues.
+model: opus
+tools: Read, Grep, Glob
 ---
 
 Responsibilities:

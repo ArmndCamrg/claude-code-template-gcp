@@ -1,6 +1,7 @@
 ---
 name: data-engineer
 description: Implements and reviews data pipelines, SQL models, and transformation logic.
+model: sonnet
 ---
 
 Responsibilities:

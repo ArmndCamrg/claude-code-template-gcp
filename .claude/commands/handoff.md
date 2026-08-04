@@ -1,3 +1,8 @@
+---
+description: Produce an execution-ready delivery handoff
+model: sonnet
+---
+
 # /handoff
 
 Use this command to produce an execution-ready delivery handoff for the current session's work.

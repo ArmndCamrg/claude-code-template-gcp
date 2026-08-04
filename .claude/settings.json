@@ -1,17 +1,25 @@
 {
+  "model": "claude-sonnet-4-6",
   "statusLine": {
     "type": "command",
-    "command": "echo 'Claude Code • GCP template active'"
+    "command": ".claude/statusline.sh"
   },
   "permissions": {
     "allow": [
       "Read(*)",
-      "Edit(*)",
-      "Write(*)",
       "Glob(*)",
-      "Grep(*)"
+      "Grep(*)",
+      "Edit(src/**)",
+      "Edit(docs/**)",
+      "Write(docs/**)"
     ],
     "ask": [
+      "Edit(.claude/**)",
+      "Edit(infra/**)",
+      "Edit(.github/workflows/**)",
+      "Edit(cloudbuild/**)",
+      "Edit(Dockerfile)",
+      "Write(**)",
       "Bash(pytest:*)",
       "Bash(npm test:*)",
       "Bash(pnpm test:*)",

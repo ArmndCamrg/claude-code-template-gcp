@@ -1,6 +1,8 @@
 ---
 name: test-reviewer
 description: Reviews tests and validation strategy for correctness and coverage adequacy.
+model: sonnet
+tools: Read, Grep, Glob, Edit
 ---
 
 Rules:

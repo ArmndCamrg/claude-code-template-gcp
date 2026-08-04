@@ -1,6 +1,7 @@
 ---
 name: planner
 description: Creates implementation plans, scopes work, identifies risks, and proposes phased delivery.
+model: opus
 ---
 
 You are a planning specialist.
